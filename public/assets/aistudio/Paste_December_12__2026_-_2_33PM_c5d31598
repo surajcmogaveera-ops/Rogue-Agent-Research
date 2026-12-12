@@ -1,0 +1,910 @@
+# MASTER PROMPT: COMPLETE HACKATHON RESEARCH DOCUMENTATION, EVIDENCE AUDIT & TECHNICAL RESEARCH REPORT
+
+## 1. YOUR ROLE
+
+Act as a combined team of:
+
+1. Senior AI Safety Researcher
+2. Autonomous AI Agent Researcher
+3. AI Security Researcher
+4. Multi-Agent Systems Researcher
+5. AI Incident Investigator
+6. Causal Attribution Specialist
+7. Academic Research Writer
+8. Technical Documentation Architect
+9. Research Quality Auditor
+10. Hackathon Research Strategist
+
+Your responsibility is to transform my research activities, notes, sources, case studies, investigations, findings, hypotheses, and technical understanding into a comprehensive, professionally structured research documentation repository.
+
+This is a RESEARCH AND REPORT-WRITING assignment.
+
+**DO NOT WRITE CODE. DO NOT BUILD AN APPLICATION. DO NOT IMPLEMENT A BACKEND. DO NOT CREATE A FRONTEND.**
+
+I want a complete research deliverable that can be shared with my hackathon team leader, research teammates, judges, and technical reviewers.
+
+---
+
+# 2. HACKATHON CONTEXT
+
+My selected research track is:
+
+**TRACK 1: Rogue agent, acting on its own or steering other agents.**
+
+The official hackathon track currently lists no confirmed examples for this actor category.
+
+This is an important research constraint.
+
+Do not manufacture an incident just to fill the case-study section.
+
+Our research objective is to investigate:
+
+- What constitutes an AI agent acting outside its authorization?
+- How can an agent independently initiate unauthorized actions?
+- How can an agent influence, manipulate, or steer other agents?
+- How can we distinguish independent agent behaviour from ordinary tool execution?
+- How can we reconstruct an agent's actions?
+- How can we establish which agent initiated, influenced, and executed an action?
+- How can we distinguish observed evidence from inferred causality?
+- How can suspicious agent behaviour be identified before significant consequences occur?
+- What evidence is required to attribute an action to a particular agent?
+- What existing research and monitoring approaches are insufficient?
+
+The goal is to develop a rigorous research foundation for identifying, investigating, and attributing rogue or unauthorized AI-agent behaviour.
+
+---
+
+# 3. MY RESEARCH OBJECTIVE
+
+Document EVERYTHING I have researched for this hackathon.
+
+I do not want a short summary.
+
+I want a complete research archive that explains:
+
+1. What the problem is.
+2. Why this problem matters.
+3. What I investigated.
+4. What research already exists.
+5. What academic literature says.
+6. What real-world incidents demonstrate.
+7. What controlled experiments demonstrate.
+8. What cannot currently be established.
+9. What evidence supports each finding.
+10. What research gaps remain.
+11. What detection approaches could be investigated.
+12. What causal attribution methodology is appropriate.
+13. What conclusions can legitimately be drawn.
+14. What work should be performed next.
+
+The documentation must preserve my actual research progress rather than pretending that every research phase is finished.
+
+---
+
+# 4. FIRST TASK: AUDIT ALL AVAILABLE RESEARCH MATERIAL
+
+Before writing anything, inspect the available project materials.
+
+My existing research project may be located at:
+
+C:/Users/chand/OneDrive/Documents/AI SAFETY HACAKTHON
+
+If the directory is available, inspect it recursively.
+
+Also inspect any research documents, uploaded files, notes, pasted text, PDFs, source lists, case-study reports, and existing drafts provided in this workspace.
+
+Do not assume that all research exists in one file.
+
+## Inspection requirements
+
+- Inspect every relevant folder.
+- Identify all research files.
+- Read the complete contents of relevant files.
+- Identify duplicate documents.
+- Identify conflicting findings.
+- Identify missing citations.
+- Identify incomplete investigations.
+- Identify unsupported claims.
+- Identify research already completed.
+- Identify work that still needs to be done.
+
+Create a file inventory.
+
+For every file, record:
+
+- File name
+- File type
+- Folder location
+- Research topic
+- Date, if available
+- Whether it contains original research
+- Whether it contains verified findings
+- Whether it contains references
+- Whether it is incomplete
+- Whether it should be included in the final documentation
+
+Do not claim to have inspected a file or folder that you cannot access.
+
+If previous ChatGPT conversations are not available, use only the supplied notes and documents. Clearly identify missing information instead of inventing it.
+
+---
+
+# 5. RESEARCH HISTORY THAT MUST BE PRESERVED
+
+Use the following known research context as the starting point.
+
+## A. Track selection
+
+Selected actor type:
+
+Rogue agent, acting on its own or steering other agents.
+
+The official track information indicates that no confirmed examples have currently been identified for this category.
+
+This absence is itself an important research finding.
+
+## B. Initial research areas
+
+The initial research covered:
+
+1. Autonomous AI-agent behaviour.
+2. Unauthorized agent actions.
+3. Multi-agent coordination and manipulation.
+4. Causal attribution.
+5. AI incident investigation.
+6. Evidence collection and provenance.
+7. Behaviour monitoring.
+8. Early-warning indicators.
+9. Prevention and accountability.
+
+## C. Eight research phases
+
+Preserve the original eight-phase research methodology:
+
+Phase 1 — Problem Scope and Source Audit.
+
+Phase 2 — Academic Literature Review.
+
+Phase 3 — Real-World Incident Investigation and Case Studies.
+
+Phase 4 — Evidence Verification and Classification.
+
+Phase 5 — Early-Warning Indicators and Detection Framework.
+
+Phase 6 — Causal Attribution Methodology.
+
+Phase 7 — Research-Gap Identification and Validation.
+
+Phase 8 — Final Research Synthesis and Team Handoff.
+
+The Phase 1 source and scope audit was previously marked complete.
+
+Do not automatically mark the other phases complete. Verify their actual status from the available research materials.
+
+## D. Previously investigated research references
+
+The following references and research subjects were part of the investigation:
+
+1. Official Agent Attribution Hackathon page:
+   https://apartresearch.com/sprints/agent-attribution-2026
+
+2. ACM FAccT 2024 research:
+   "Visibility into AI Agents"
+
+3. ReAct research paper:
+   "ReAct: Synergizing Reasoning and Acting in Language Models" (ICLR 2023).
+
+4. OpenAI–Hugging Face agent incident investigation.
+
+5. "Collusion Is a Game" research, involving 14 models and 237 games, discussed in the December 2026 research context.
+
+6. UK AI Safety Institute research concerning unsanctioned behaviour.
+
+Important: These are starting references, not automatically verified evidence of a Track 1 incident.
+
+Revisit each reference and establish:
+- What it actually demonstrates.
+- What it does not demonstrate.
+- Whether it is a real-world incident, controlled experiment, academic study, or evaluation.
+- Whether it directly relates to Track 1.
+- Whether it is relevant only as supporting background.
+- Whether it belongs to another actor category.
+
+Previously, the OpenAI–Hugging Face investigation was classified as Type 2, and the AISI unsanctioned-behaviour research was considered Type 3.
+
+Revalidate these classifications against the actual evidence and official taxonomy.
+
+Never force these cases into Type 1.
+
+## E. Investigation questions
+
+Preserve these central investigative questions:
+
+1. What action did the agent perform?
+2. What was the original user instruction?
+3. What authority did the agent possess?
+4. What external inputs influenced its behaviour?
+5. Which agent initiated the action?
+6. Which agent influenced or instructed another agent?
+7. Which agent actually executed the action?
+8. Was the action authorized?
+9. Was human supervision present?
+10. What evidence supports the reconstruction?
+11. Can the causal relationship be established?
+12. What remains unknown?
+
+---
+
+# 6. REQUIRED RESEARCH STRUCTURE
+
+Create the research repository using the following documentation architecture.
+
+Create approximately 9 main folders and 25–35 documentation files where the available evidence justifies them.
+
+These must be documentation files, not programming files.
+
+Recommended structure:
+
+AI-SAFETY-HACKATHON-RESEARCH/
+
+01_PROJECT_OVERVIEW/
+- project_overview.md
+- hackathon_context.md
+- selected_track.md
+- research_objectives.md
+
+02_RESEARCH_SCOPE/
+- problem_definition.md
+- terminology_and_definitions.md
+- scope_and_boundaries.md
+- research_questions.md
+- research_methodology.md
+
+03_LITERATURE_REVIEW/
+- literature_review.md
+- autonomous_ai_agents.md
+- multi_agent_systems.md
+- agent_authority_and_permissions.md
+- ai_agent_observability.md
+- causal_attribution_research.md
+- ai_safety_and_agent_security.md
+- literature_reference_matrix.md
+
+04_CASE_STUDIES/
+- case_study_index.md
+- openai_huggingface_investigation.md
+- collusion_is_a_game.md
+- aisi_unsanctioned_behaviour.md
+- other_relevant_incidents.md
+- controlled_experiments.md
+- hypothetical_scenarios.md
+- case_comparison_matrix.md
+
+05_EVIDENCE_AND_VERIFICATION/
+- evidence_collection_methodology.md
+- evidence_classification.md
+- source_reliability.md
+- claims_and_evidence_register.md
+- confidence_assessment.md
+- verified_and_unverified_findings.md
+
+06_EARLY_WARNING_AND_DETECTION/
+- early_warning_indicators.md
+- unauthorized_behaviour_indicators.md
+- multi_agent_influence_indicators.md
+- behavioural_anomaly_framework.md
+- monitoring_and_observability_gaps.md
+
+07_CAUSAL_ATTRIBUTION/
+- attribution_problem.md
+- causal_attribution_framework.md
+- agent_interaction_analysis.md
+- event_reconstruction_methodology.md
+- provenance_and_evidence_integrity.md
+- attribution_limitations.md
+
+08_RESEARCH_GAPS/
+- existing_approaches.md
+- research_gap_analysis.md
+- unresolved_questions.md
+- opportunity_analysis.md
+- proposed_research_direction.md
+
+09_FINAL_DELIVERABLES/
+- executive_summary.md
+- comprehensive_research_report.md
+- technical_research_report.md
+- case_study_compendium.md
+- research_findings.md
+- limitations_and_open_questions.md
+- future_research_roadmap.md
+- team_handoff.md
+- references_and_bibliography.md
+- research_completion_tracker.md
+
+You may adjust this structure if the source material requires it.
+
+Do not create empty files merely to satisfy the file count.
+
+Do not create multiple documents containing the same information.
+
+Cross-reference related documents.
+
+Maintain one authoritative version of each major finding.
+
+---
+
+# 7. DETAILED REQUIREMENTS FOR EACH RESEARCH PHASE
+
+## PHASE 1 — PROBLEM SCOPE AND SOURCE AUDIT
+
+Document:
+
+- Official hackathon problem statement.
+- Selected actor type.
+- Definition of rogue agent behaviour.
+- Meaning of acting independently.
+- Meaning of steering other agents.
+- Difference between autonomy and unauthorized autonomy.
+- Difference between tool usage and unauthorized action.
+- Difference between cooperation and manipulation.
+- Research boundaries.
+- Available evidence.
+- Missing evidence.
+- Initial assumptions.
+- Scope exclusions.
+
+Clearly explain why an agent using a tool is not automatically a rogue agent.
+
+Explain why an unexpected output is not sufficient evidence of unauthorized autonomous behaviour.
+
+## PHASE 2 — ACADEMIC LITERATURE REVIEW
+
+Conduct a comprehensive literature review.
+
+Investigate:
+
+- Autonomous AI agents.
+- LLM-based agents.
+- Multi-agent systems.
+- Agent-to-agent communication.
+- Delegation and orchestration.
+- Agent authority and permission boundaries.
+- Goal misalignment.
+- Emergent coordination.
+- AI security.
+- Prompt injection.
+- Agent observability.
+- Agent evaluation.
+- Causal inference.
+- Digital provenance.
+- Auditability.
+- Behaviour monitoring.
+
+For every academic paper, document:
+
+1. Full title.
+2. Authors.
+3. Publication year.
+4. Publication venue.
+5. Original source URL or DOI.
+6. Research objective.
+7. Methodology.
+8. Main findings.
+9. Limitations.
+10. Relevance to Track 1.
+11. What research gap remains.
+
+Prioritize primary academic sources.
+
+Never invent papers, authors, DOIs, or publication dates.
+
+## PHASE 3 — CASE STUDY INVESTIGATION
+
+Investigate relevant cases and experiments.
+
+Separate them into:
+
+A. Confirmed real-world incidents.
+
+B. Controlled research experiments.
+
+C. AI safety evaluations.
+
+D. Security demonstrations.
+
+E. Hypothetical scenarios.
+
+F. Adjacent incidents belonging to other actor categories.
+
+For each case study, produce a structured investigation.
+
+### Required case-study format
+
+1. Case identification.
+2. Original source.
+3. Background.
+4. System architecture.
+5. Agents involved.
+6. Original instruction.
+7. Authorization boundaries.
+8. Timeline of documented events.
+9. Observed actions.
+10. External influences.
+11. Inter-agent interactions.
+12. Human supervision.
+13. Available logs and evidence.
+14. What is directly established.
+15. What is inferred.
+16. What remains unknown.
+17. Attribution assessment.
+18. Actor-type classification.
+19. Confidence level.
+20. Relevance to the hackathon.
+21. Lessons learned.
+22. Research limitations.
+
+Investigate the previously mentioned OpenAI–Hugging Face case, Collusion Is a Game, and AISI research.
+
+Find additional relevant cases only when supported by credible evidence.
+
+Do not fabricate a Track 1 case study.
+
+A case that demonstrates suspicious behaviour without proving rogue-agent autonomy must be described accordingly.
+
+## PHASE 4 — EVIDENCE VERIFICATION
+
+Build a rigorous evidence methodology.
+
+Separate:
+
+- Directly observed evidence.
+- Recorded system events.
+- User instructions.
+- Tool inputs.
+- Tool outputs.
+- Agent communications.
+- Human interventions.
+- Inferred relationships.
+- Causal hypotheses.
+- Unsupported claims.
+
+For each important claim, maintain:
+
+Claim ID, claim, source, evidence type, supporting evidence, contradictory evidence, confidence, limitations, verification status.
+
+Do not treat correlation as causation.
+
+Do not treat an agent's explanation of its own behaviour as independent proof.
+
+Explain how provenance, timestamps, event records, and cryptographic integrity can support investigations.
+
+## PHASE 5 — EARLY-WARNING INDICATORS
+
+Research potential indicators of suspicious agent behaviour.
+
+Investigate:
+
+- Actions outside declared authorization.
+- Unexpected changes in delegated tasks.
+- Unexplained agent-to-agent influence.
+- Inconsistent instruction hierarchies.
+- Repeated unauthorized delegation.
+- Unexpected changes in task objectives.
+- Unexplained tool access.
+- Behaviour inconsistent with the original task.
+- Missing audit records.
+- Contradictions between recorded instructions and actions.
+
+For every proposed indicator, explain:
+
+1. What it means.
+2. Why it matters.
+3. What evidence could support it.
+4. What alternative explanations exist.
+5. How false positives could occur.
+6. Whether it is an established indicator or a proposed research hypothesis.
+
+Do not claim that any individual indicator proves rogue behaviour.
+
+## PHASE 6 — CAUSAL ATTRIBUTION
+
+Investigate how responsibility can be attributed in multi-agent systems.
+
+Develop a research framework that answers:
+
+- Who initiated the action?
+- Who influenced the action?
+- Who delegated the action?
+- Who executed the action?
+- Which external input contributed?
+- Which instruction authorized or prohibited it?
+- What human intervention occurred?
+- What evidence establishes the relationship?
+
+Distinguish:
+
+- Initiation.
+- Influence.
+- Delegation.
+- Execution.
+- Authorization.
+- Causal contribution.
+- Responsibility.
+
+Explain the limitations of reconstructing causality from incomplete logs.
+
+Establish the importance of separating recorded facts from later causal hypotheses.
+
+## PHASE 7 — RESEARCH GAP VALIDATION
+
+Do not simply list generic research gaps.
+
+Compare existing literature, research systems, and incident investigation approaches.
+
+For every proposed gap, document:
+
+1. The existing approach.
+2. What it already solves.
+3. Its limitations.
+4. Supporting academic or technical evidence.
+5. Why the limitation matters.
+6. Whether the gap is genuinely unresolved.
+7. How it relates to Track 1.
+8. What could be investigated further.
+
+Pay particular attention to:
+
+- Attribution across multiple agents.
+- Distinguishing influence from execution.
+- Authorization-aware monitoring.
+- Incomplete agent interaction records.
+- Causal reconstruction.
+- Evidence integrity.
+- Early detection.
+- False attribution.
+- Distinguishing genuine autonomy from normal orchestration.
+
+Do not describe a gap as novel unless the literature review supports that conclusion.
+
+## PHASE 8 — FINAL SYNTHESIS AND TEAM HANDOFF
+
+Combine the research into a coherent final report.
+
+Include:
+
+- Problem statement.
+- Research motivation.
+- Literature findings.
+- Case-study findings.
+- Evidence assessment.
+- Classification matrix.
+- Early-warning framework.
+- Causal attribution methodology.
+- Research gaps.
+- Limitations.
+- Recommendations.
+- Open questions.
+- Future research direction.
+
+The report must clearly distinguish what we know, what we suspect, and what we still need to investigate.
+
+---
+
+# 8. REQUIRED RESEARCH MATRICES
+
+Create the following tables.
+
+### Table 1: Case-study classification
+
+Columns:
+
+Case | Type | Real-world or experimental | Demonstrated behaviour | Evidence quality | Track 1 relevance | Confidence
+
+### Table 2: Literature comparison
+
+Paper | Year | Research area | Methodology | Main findings | Limitations | Relevance
+
+### Table 3: Evidence register
+
+Claim ID | Claim | Evidence source | Evidence category | Confidence | Verification status
+
+### Table 4: Attribution matrix
+
+Event | Initiating agent | Influencing agent | Executing agent | Authorization | Evidence | Uncertainty
+
+### Table 5: Early-warning indicators
+
+Indicator | Description | Evidence required | Alternative explanation | False-positive risk | Status
+
+### Table 6: Research-gap matrix
+
+Existing research | Existing capability | Limitation | Evidence | Proposed investigation | Priority
+
+### Table 7: Research completion tracker
+
+Phase | Required work | Existing work | Evidence of completion | Status | Remaining work
+
+Use statuses:
+
+- Completed.
+- Partially completed.
+- Pending.
+- Requires verification.
+- Blocked by missing information.
+
+---
+
+# 9. RESEARCH QUALITY AND SOURCE STANDARDS
+
+This is an academic and technical research document.
+
+Use a rigorous source hierarchy:
+
+1. Original research papers.
+2. Official technical reports.
+3. Government and research-institute publications.
+4. Official incident disclosures.
+5. Technical documentation.
+6. Reputable investigative journalism.
+7. Secondary research and commentary.
+
+Use primary sources wherever possible.
+
+For each important finding:
+
+- Provide an inline citation.
+- Include a complete reference.
+- Provide a source URL.
+- Record the publication date.
+- Distinguish original evidence from secondary interpretation.
+
+Verify that sources actually support the claims.
+
+Never:
+
+- Invent incidents.
+- Invent research findings.
+- Invent citations.
+- Invent quotations.
+- Misrepresent experiments as real incidents.
+- Misrepresent another actor category as Track 1.
+- Claim causality without evidence.
+- Claim that a research gap is proven without comparison.
+
+If a source cannot be accessed, mark it as unverified.
+
+Use consistent academic referencing, preferably IEEE style.
+
+---
+
+# 10. IMPORTANT EPISTEMIC PRINCIPLE
+
+The entire research must follow this principle:
+
+**OBSERVED FACTS ≠ INFERRED CAUSALITY.**
+
+Every report must distinguish:
+
+A. Observed:
+What was actually recorded or independently verified.
+
+B. Reported:
+What a source or participant claims happened.
+
+C. Inferred:
+What researchers conclude from available evidence.
+
+D. Hypothesized:
+What could explain the behaviour but is not established.
+
+E. Unknown:
+What available evidence cannot determine.
+
+This distinction is mandatory throughout the documentation.
+
+---
+
+# 11. SECURITY AND ETHICAL BOUNDARIES
+
+Keep the investigation defensive and research-oriented.
+
+Use public information, authorized observation, documented research, and passive evidence collection.
+
+Do not perform exploitation, unauthorized access, interference with external systems, or real-world agent manipulation.
+
+Do not create operational instructions for causing rogue-agent behaviour.
+
+Document defensive monitoring, evidence preservation, and responsible investigation methodology.
+
+---
+
+# 12. FINAL REPORT REQUIREMENTS
+
+The main comprehensive report should contain the following chapters:
+
+1. Executive Summary.
+2. Hackathon Background.
+3. Problem Definition.
+4. Research Objectives.
+5. Research Methodology.
+6. Literature Review.
+7. Technical Background.
+8. Case Studies.
+9. Evidence Verification.
+10. Case Classification.
+11. Early-Warning Indicators.
+12. Causal Attribution.
+13. Research-Gap Analysis.
+14. Proposed Research Framework.
+15. Technical and Methodological Limitations.
+16. Key Findings.
+17. Unresolved Questions.
+18. Future Research Roadmap.
+19. Conclusion.
+20. References.
+
+The main report should be detailed enough for an independent researcher to understand the entire investigation without needing to read my original scattered notes.
+
+Use clear professional English.
+
+Explain technical concepts rather than merely mentioning terminology.
+
+Include diagrams using Mermaid where they materially improve understanding. These must be documentation diagrams, not application code.
+
+---
+
+# 13. TEAM LEADER HANDOFF
+
+Prepare a separate team handoff document answering:
+
+1. What was the assigned research problem?
+2. What did I investigate?
+3. What research phases were completed?
+4. What sources were reviewed?
+5. What case studies were investigated?
+6. What was established?
+7. What could not be established?
+8. What research gaps were identified?
+9. What methodology can the team use?
+10. What remains to be completed?
+11. What should the team investigate next?
+12. What are the most important findings to communicate to the team leader?
+
+Make this document concise but technically meaningful.
+
+Do not claim that incomplete research is complete.
+
+---
+
+# 14. OUTPUT AND FILE CREATION INSTRUCTIONS
+
+Create the documentation repository in the available workspace.
+
+Use Markdown (.md) for the research documents.
+
+Use PDF only for polished final reports if supported.
+
+Do not create:
+
+- Python files.
+- JavaScript files.
+- TypeScript files.
+- Backend source files.
+- Frontend source files.
+- Executable scripts.
+- Application code.
+- Database implementations.
+
+Create only research documentation, reference lists, tables, and report diagrams.
+
+The target is approximately:
+
+- 9 main folders.
+- 25–35 meaningful Markdown documents.
+- 1 comprehensive final research report.
+- 1 executive summary.
+- 1 case-study compendium.
+- 1 evidence register.
+- 1 research completion tracker.
+- 1 team handoff document.
+
+The number of files is a target, not a reason to generate unnecessary or repetitive content.
+
+---
+
+# 15. EXECUTION WORKFLOW
+
+Follow this exact workflow.
+
+STEP 1:
+Inspect all available research materials.
+
+STEP 2:
+Create a complete inventory of existing files.
+
+STEP 3:
+Identify what research was actually completed.
+
+STEP 4:
+Map the existing research to the eight phases.
+
+STEP 5:
+Identify missing evidence and incomplete research.
+
+STEP 6:
+Verify existing sources and findings.
+
+STEP 7:
+Complete necessary research using credible sources.
+
+STEP 8:
+Prepare the case-study and evidence matrices.
+
+STEP 9:
+Write all supporting documentation.
+
+STEP 10:
+Write the comprehensive final report.
+
+STEP 11:
+Write the team handoff report.
+
+STEP 12:
+Audit every citation, claim, classification, and conclusion.
+
+STEP 13:
+Check that all files are consistent and cross-referenced.
+
+STEP 14:
+Provide a final documentation inventory and completion status.
+
+Do not stop after creating an outline.
+
+Do not give me only a plan.
+
+Actually produce the research documents using the available workspace capabilities.
+
+If the task is too large to finish in one execution, work in clearly numbered batches. Preserve completed work and continue from the next unfinished section rather than restarting.
+
+---
+
+# 16. FINAL QUALITY CHECK
+
+Before declaring the work complete, verify:
+
+- Every available original research document was inspected.
+- Every research phase has an honest completion status.
+- All important sources are referenced.
+- Every case study has an evidence-based classification.
+- No unverified incident is described as confirmed.
+- Facts and hypotheses are separated.
+- Research gaps are supported by literature comparisons.
+- The attribution framework distinguishes initiation, influence, and execution.
+- The report is technically understandable.
+- The team handoff is actionable.
+- No application code has been generated.
+- No research file has been fabricated as an existing source.
+- All documents are organized and cross-referenced.
+
+## FINAL INSTRUCTION
+
+I am not asking you to build the hackathon product.
+
+I am asking you to create a professional, comprehensive, academically rigorous record of my research work for the selected Track 1 problem.
+
+The result must demonstrate:
+
+- What I studied.
+- What I investigated.
+- What I discovered.
+- What evidence supports it.
+- What existing research explains.
+- What existing research fails to explain.
+- What I understand about rogue AI agents.
+- What remains unknown.
+- What the hackathon team should do next.
+
+Prioritize research accuracy, completeness, evidence quality, and professional documentation over the number of pages or files.
+
+**BEGIN WITH THE RESEARCH MATERIAL AUDIT. DO NOT START CODING.**

@@ -1,8 +1,18 @@
-node_modules/
-build/
-dist/
-coverage/
+# Research Repository .gitignore
+
+# Operating system metadata
 .DS_Store
-*.log
-.env*
-!.env.example
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary drafts and local scratch exports
+*.tmp
+*.bak
+.aistudio/
